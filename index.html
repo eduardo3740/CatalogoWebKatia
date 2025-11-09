@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Katia Unicornio | Catálogo de Joyería</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    <header>
+        <img src="imagenes/katia_logo.png" alt="Logo Katia Unicornio" class="logo">
+        <h1>KATIA UNICORNIO</h1>
+        <p class="slogan">«Detalles que encantan»</p>
+    </header>
+
+    <nav>
+        <button onclick="mostrarSeccion('aretes')">Aretes</button>
+        <button onclick="mostrarSeccion('cadenas')">Cadenas</button>
+        <button onclick="mostrarSeccion('pulseras')">Pulseras</button>
+    </nav>
+
+    <main>
+        <!-- Sección Aretes -->
+        <section id="aretes" class="categoria">
+            <h2>Aretes</h2>
+            <div class="productos">
+                <div class="producto">
+                    <img src="imagenes/JOY1001_aretes_cuerno.jpg" alt="Arete Cuerno">
+                    <h3>Arete Cuerno</h3>
+                    <p class="precio">$390 MXN</p>
+                    <p class="codigo">Código: JOY1001</p>
+                </div>
+                <div class="producto">
+                    <img src="imagenes/JOY1002_aretes_mariposa.jpg" alt="Aretes Mariposa">
+                    <h3>Aretes Mariposa</h3>
+                    <p class="precio">$220 MXN</p>
+                    <p class="codigo">Código: JOY1002</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección Cadenas -->
+        <section id="cadenas" class="categoria oculto">
+            <h2>Cadenas</h2>
+            <div class="productos">
+                <div class="producto">
+                    <img src="imagenes/JOY1003_cadena_florentino.jpg" alt="Cadena Florentino">
+                    <h3>Cadena Florentino 18K</h3>
+                    <p class="precio">$1160 MXN</p>
+                    <p class="codigo">Código: JOY1003</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección Pulseras -->
+        <section id="pulseras" class="categoria oculto">
+            <h2>Pulseras</h2>
+            <div class="productos">
+                <div class="producto">
+                    <img src="imagenes/JOY1004_pulsera_aro.jpg" alt="Pulsera Aro">
+                    <h3>Pulsera Aro</h3>
+                    <p class="precio">$698 MXN</p>
+                    <p class="codigo">Código: JOY1004</p>
+                </div>
+                <div class="producto">
+                    <img src="imagenes/JOY1005_pulsera_italiana.jpg" alt="Pulsera Italiana">
+                    <h3>Pulsera Italiana 18K</h3>
+                    <p class="precio">$610 MXN</p>
+                    <p class="codigo">Código: JOY1005</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>✨ Katia Unicornio · Donde cada detalle brilla ✨</p>
+    </footer>
+
+    <script>
+        function mostrarSeccion(id) {
+            document.querySelectorAll('.categoria').forEach(sec => sec.classList.add('oculto'));
+            document.getElementById(id).classList.remove('oculto');
+        }
+    </script>
+</body>
+</html>

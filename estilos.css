@@ -1,0 +1,99 @@
+body {
+    background-color: #000;
+    color: #fff;
+    font-family: 'Playfair Display', serif;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    padding: 40px;
+    background: linear-gradient(180deg, #111, #000);
+    border-bottom: 2px solid #D4AF37;
+}
+
+.logo {
+    width: 120px;
+    margin-bottom: 10px;
+}
+
+h1 {
+    color: #D4AF37;
+    font-size: 36px;
+    letter-spacing: 3px;
+}
+
+.slogan {
+    font-style: italic;
+    color: #ccc;
+}
+
+nav {
+    margin: 20px 0;
+}
+
+nav button {
+    background-color: #D4AF37;
+    border: none;
+    color: #000;
+    font-weight: bold;
+    padding: 10px 25px;
+    margin: 5px;
+    cursor: pointer;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+
+nav button:hover {
+    background-color: #fff;
+    color: #000;
+}
+
+.categoria {
+    display: block;
+}
+
+.oculto {
+    display: none;
+}
+
+.productos {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+.producto {
+    background-color: #111;
+    border: 1px solid #D4AF37;
+    border-radius: 10px;
+    padding: 15px;
+    width: 220px;
+    box-shadow: 0 0 10px rgba(212, 175, 55, 0.5);
+    transition: transform 0.3s;
+}
+
+.producto:hover {
+    transform: scale(1.05);
+}
+
+.producto img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.precio {
+    color: #D4AF37;
+    font-weight: bold;
+    margin-top: 5px;
+}
+
+footer {
+    padding: 20px;
+    border-top: 1px solid #D4AF37;
+    margin-top: 40px;
+    color: #bbb;
+}
